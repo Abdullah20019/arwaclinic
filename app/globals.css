@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f7fbff;
+  --foreground: #0e1e2f;
+}
+
+body {
+  color: var(--foreground);
+  background: linear-gradient(
+    180deg,
+    #e8f5ff 0%,
+    #f2f9ff 28%,
+    #f7fbff 56%,
+    #edf7ff 100%
+  );
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at top right, rgba(42, 138, 211, 0.18), transparent 36%),
+    radial-gradient(circle at 20% 70%, rgba(66, 165, 245, 0.16), transparent 42%),
+    radial-gradient(circle at bottom left, rgba(201, 212, 227, 0.4), transparent 48%);
+  background-attachment: fixed;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+}
